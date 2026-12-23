@@ -1,0 +1,7 @@
+# Opcional: só para quem um dia for publicar pelo computador (wrangler).
+# Pelo celular, o guia GUIA-PASSO-A-PASSO.md não precisa disto.
+name = "bot-corrida"
+main = "worker.js"
+compatibility_date = "2026-12-23"
+# Segredos NUNCA aqui: TELEGRAM_BOT_TOKEN, GEMINI_API_KEY, WEBHOOK_SECRET,
+# SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY vão em Variables and Secrets.
